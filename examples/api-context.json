@@ -1,0 +1,12 @@
+{
+  "type": "context",
+  "description": "External API context",
+  "api": {
+    "name": "Weather API",
+    "fields": [
+      "temperature",
+      "humidity"
+    ],
+    "units": "metric"
+  }
+}

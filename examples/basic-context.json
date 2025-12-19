@@ -1,0 +1,12 @@
+{
+  "type": "context",
+  "description": "Minimal static task context",
+  "context": {
+    "role": "assistant",
+    "goal": "Summarize input text",
+    "constraints": [
+      "Concise",
+      "Bullet points"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "context",
+  "description": "Agent memory example",
+  "memory": {
+    "short_term": [
+      "User asked about MCP"
+    ],
+    "long_term": [
+      "User prefers concise answers"
+    ]
+  }
+}

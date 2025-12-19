@@ -1,0 +1,14 @@
+{
+  "type": "context",
+  "description": "Declaring available tools",
+  "tools": [
+    {
+      "name": "search",
+      "purpose": "Search the web"
+    },
+    {
+      "name": "calculator",
+      "purpose": "Perform calculations"
+    }
+  ]
+}
